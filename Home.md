@@ -29,7 +29,7 @@ Korisnik može izraditi narudžbenicu u PDF formatu za one artikle za koje smatr
 
 ### Inventura
 
-Funkcionalnost koja omogućuje usklađivanje stvarnog stanja u trovini sa knjigovodstvenim stanjem, odnosno omogućuje da korisnik utvrdi je li ostvaren manjak ili višak proizvoda u trgovini. 
+Funkcionalnost koja omogućuje usklađivanje stvarnog stanja u trgovini sa knjigovodstvenim stanjem, odnosno omogućuje da korisnik utvrdi je li ostvaren manjak ili višak proizvoda u trgovini. 
 
 ### Statistika prodaje
 
