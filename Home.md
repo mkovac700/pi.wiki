@@ -37,8 +37,8 @@ Analitički prikaz podataka o prodanim proizvodima u određenom vremenskom razdo
 
 ***
 ## Tehnologije i oprema
-C# (.NET, WPF)
-MS SQL
-MS SQL Server Management Studio - za pristup i manipulaciju bazom podataka.
-Sourcetree
-VisualParadigm
+* C# (.NET, WPF)
+* MS SQL
+* MS SQL Server Management Studio - za pristup i manipulaciju bazom podataka.
+* Sourcetree
+* VisualParadigm
