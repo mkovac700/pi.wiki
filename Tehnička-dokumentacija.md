@@ -16,7 +16,7 @@ Oznaka | Naziv | Opis
 ### 2.1.4 Arhitektura aplikacije
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
 ### 2.1.5 Prikazi zaslona
-Prijava korisnika u aplikaciju:
+Prijava korisnika u aplikaciju:  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/prijava_screen.png)   
 Početni zaslon nakon prijave:
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/home_screen.png)  
