@@ -64,7 +64,9 @@ Oznaka | Naziv | Opis
 IRK-1| Skeniranje koda | Korisnik skenira kod s artikla kako bi se isti pojavio na računu
 IRK-2| Upisivanje količine | Korisnik upisuje količinu za svaki proizvod, ukoliko je količina veća od 1
 IRK-3| Storniranje računa | Korisnik klikom na gumb može poništiti čitav račun ukoliko kupac odustane od kupnje
-IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
+IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu   
+  
+
 **Dio dijagrama klasa** <br/>
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda**<br/>
