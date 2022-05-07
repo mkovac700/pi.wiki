@@ -85,10 +85,11 @@ Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodan
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
-SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno  <br/>
+  
+**Dio dijagrama klasa** <br/>
+**Dijagram aktivnosti** <br/>
+**Dijagram slijeda** <br/>
 ### 2.2.8 Upravljanje satnicom
 Opis
 Funkcijski zahtjevi
