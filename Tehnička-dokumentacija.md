@@ -33,11 +33,18 @@ Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.4 Naručivanje artikala
-Opis
-Funkcijski zahtjevi
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+**Opis**
+Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu.
+**Funkcijski zahtjevi**
+Oznaka | Naziv | Opis 
+NA-1 | Odabir dobavljača | Korisnik odabire iz sustava ponuđene dobavljače
+NA-2 | Unos šifre artikla | Korisnik pretražuje po šifri artikla kako bi brže pronašao artikl koji traži od točno tog dobavljača
+NA-3 | Unos količine | Nakon odabira artikla (klikom), korisnik upisuje količinu koja je potrebna trgovini
+NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodati odabrani artikl u upisanoj količini na narudžbenicu
+
+**Dio dijagrama klasa**
+**Dijagram aktivnosti**
+**Dijagram slijeda**
 ### 2.2.5 Izrada računa kupcu
 Opis
 Funkcijski zahtjevi
