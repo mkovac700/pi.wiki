@@ -1,5 +1,6 @@
 # 1. Specifikacija korisničkih zahtjeva
-## 1.1. Uvod
+## 1.1. Uvod (Tea Kovačević)
+U današnje vrijeme postoji mnogi broj malih obrtnika koji se bave maloprodajom mješovite robe, no njihov je zajednički problem vrlo često zastarjeli softver koji im često otežava posao. Potaknuti tim problemom, odlučili smo napraviti aplikaciju koja će omogućavati vlasnicima maloprodajnih trgovina obavljanje najbitnijih mogućnosti, primjerice upravljanje zalihama robe, izdavanje računa kupcima te kreiranje popratne dokumentacije za poslovne procese, brzim i efikasnim. U ovoj ćemo tehničkoj dokumentaciji pomoću različitih UML dijagrama oblikovati zahtjeve naših krajnjih korisnika, prilikom čega ćemo detaljno objašnjavati terminologiju vezanu uz sam dokument, kao i uz aplikaciju, kako bismo maksimalno olakšali pogled naših budućih korisnika.
 ## 1.2. Opis aplikacije
 ## 1.3. Funkcionalni zahtjevi
 ## 1.4. Nefunkcionalni zahtjevi
