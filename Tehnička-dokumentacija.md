@@ -14,7 +14,36 @@ Oznaka | Naziv | Opis
 ### 2.1.2 Dijagram klasa
 ### 2.1.3 Dijagram slučajeva korištenja
 ### 2.1.4 Arhitektura aplikacije
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
 ### 2.1.5 Prikazi zaslona
+Prijava korisnika u aplikaciju:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/prijava_screen.png)   
+Početni zaslon nakon prijave:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/home_screen.png)  
+Upravljanje artiklima na skladištu: 
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/upravljanje_artiklima_screen.png)  
+Dodavanje novog artikla na skladište:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/dodaj%20novi%20artikl_screen.png)  
+Zaprimanje artikla:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/zaprimanje%20artikala_screen.png)  
+Naručivanje artikla od dobavljača:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/narucivanje_artikala_screen.png)  
+Izgled zaslona gdje se kreira račun: 
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/racun_screen.png)  
+Inventura:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/inventura_screen.png)  
+Statistika prodaje:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/statistika%20prodaje_screen.png)  
+Upravljanje satnicom zaposlenika:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/upravljanje%20satnicom_screen.png)  
+Izrada povratnice:
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/izrada%20povratnice_screen.png)  
+
+
+
+
+
+
 ## 2.2. Detaljni opis funkcionalnosti
 ### 2.2.1 Registracija i prijava
 Opis
