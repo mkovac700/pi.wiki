@@ -36,6 +36,7 @@ Dijagram slijeda
 **Opis**  <br/>
 Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu. <br/>
 **Funkcijski zahtjevi** <br/>
+
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 NA-1 | Odabir dobavljača | Korisnik odabire iz sustava ponuđene dobavljače
