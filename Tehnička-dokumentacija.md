@@ -37,6 +37,7 @@ Dijagram slijeda
 Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu.
 **Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 NA-1 | Odabir dobavljača | Korisnik odabire iz sustava ponuđene dobavljače
 NA-2 | Unos šifre artikla | Korisnik pretražuje po šifri artikla kako bi brže pronašao artikl koji traži od točno tog dobavljača
 NA-3 | Unos količine | Nakon odabira artikla (klikom), korisnik upisuje količinu koja je potrebna trgovini
