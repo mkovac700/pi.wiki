@@ -33,8 +33,8 @@ Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.4 Naručivanje artikala
-**Opis**
-Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu.
+**Opis**  
+  Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu.
 **Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
