@@ -3,6 +3,8 @@
 U današnje vrijeme postoji mnogi broj malih obrtnika koji se bave maloprodajom mješovite robe, no njihov je zajednički problem vrlo često zastarjeli softver koji im često otežava posao. Potaknuti tim problemom, odlučili smo napraviti aplikaciju koja će omogućavati vlasnicima maloprodajnih trgovina obavljanje najbitnijih mogućnosti, primjerice upravljanje zalihama robe, izdavanje računa kupcima te kreiranje popratne dokumentacije za poslovne procese, brzim i efikasnim. U ovoj ćemo tehničkoj dokumentaciji pomoću različitih UML dijagrama oblikovati zahtjeve naših krajnjih korisnika, prilikom čega ćemo detaljno objašnjavati terminologiju vezanu uz sam dokument, kao i uz aplikaciju, kako bismo maksimalno olakšali pogled naših budućih korisnika.
 ## 1.2. Opis aplikacije
 ## 1.3. Funkcionalni zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 ## 1.4. Nefunkcionalni zahtjevi
 ## 1.5. Ključni pokazatelji uspjeha
 
@@ -17,18 +19,24 @@ U današnje vrijeme postoji mnogi broj malih obrtnika koji se bave maloprodajom 
 ### 2.2.1 Registracija i prijava
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.2 Upravljanje artiklima
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.3 Zaprimanje artikala
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
@@ -44,36 +52,50 @@ NA-2 | Unos šifre artikla | Korisnik pretražuje po šifri artikla kako bi brž
 NA-3 | Unos količine | Nakon odabira artikla (klikom), korisnik upisuje količinu koja je potrebna trgovini
 NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodati odabrani artikl u upisanoj količini na narudžbenicu
 
-**Dio dijagrama klasa**
-**Dijagram aktivnosti**
-**Dijagram slijeda**
+**Dio dijagrama klasa**<br/>
+**Dijagram aktivnosti**<br/>
+**Dijagram slijeda**<br/>
 ### 2.2.5 Izrada računa kupcu
-Opis
-Funkcijski zahtjevi
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja.
+**Funkcijski zahtjevi** <br/>
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
+IRK-1| Skeniranje koda | Korisnik skenira kod s artikla kako bi se isti pojavio na računu
+IRK-2| Upisivanje količine | Korisnik upisuje količinu za svaki proizvod, ukoliko je količina veća od 1
+IRK-3| Storniranje računa | Korisnik klikom na gumb može poništiti čitav račun ukoliko kupac odustane od kupnje
+IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
+**Dio dijagrama klasa** <br/>
+**Dijagram aktivnosti** <br/>
+**Dijagram slijeda**<br/>
 ### 2.2.6 Inventura
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.7 Statistika prodaje
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.8 Upravljanje satnicom
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.9 Izrada povratnice
 Opis
 Funkcijski zahtjevi
+Oznaka | Naziv | Opis 
+| ------------- | ------------- | ------------- |
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
