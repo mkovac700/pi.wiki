@@ -79,10 +79,13 @@ Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.7 Statistika prodaje
-Opis
-Funkcijski zahtjevi
+**Opis**  
+Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodanim artiklima kako bi ustvrdili koji proizvodi se najviše ili najmanje prodaju te koliki prihod generiraju.   
+**Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
+SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
