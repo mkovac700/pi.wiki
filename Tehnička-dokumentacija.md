@@ -127,8 +127,9 @@ NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodat
 **Dijagram slijeda**<br/>  
 
 ### 2.2.5 Izrada računa kupcu
-Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja.
-**Funkcijski zahtjevi** <br/>
+**Opis** <br/><br/>
+Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja. <br/><br/>
+**Funkcijski zahtjevi** <br/><br/>
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 IRK-1| Skeniranje koda | Korisnik skenira kod s artikla kako bi se isti pojavio na računu
@@ -151,9 +152,9 @@ Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 ### 2.2.7 Statistika prodaje
-**Opis**  
-Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodanim artiklima kako bi ustvrdili koji proizvodi se najviše ili najmanje prodaju te koliki prihod generiraju.   
-**Funkcijski zahtjevi**
+**Opis** <br/><br/>
+Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodanim artiklima kako bi ustvrdili koji proizvodi se najviše ili najmanje prodaju te koliki prihod generiraju.  <br/><br/> 
+**Funkcijski zahtjevi** <br/><br/>
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
