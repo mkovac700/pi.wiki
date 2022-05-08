@@ -5,7 +5,7 @@ U današnje vrijeme postoji mnogi broj malih obrtnika koji se bave maloprodajom 
 Naša je aplikacija namijenjena različitim kupcima, odnosno trgovinama mješovite robe i njihovim vlasnicima, te će shodno tome, spomenuti vlasnici (korisnici aplikacije) imati mogućnost prilagodbe sučelja i ostalih komponenti svojim potrebama, pri čemu se konkretno misli na promjenu dizajna računa, logotipa i sl. Aplikacija će imati tri različita pogleda, odnosno uloge: uloga superusera, uloga administratora te uloga zaposlenika. Svakodnevni korisnici ove aplikacije bit će zaposlenici, odnosno trgovci, koji će imati mogućnosti upravljanja artiklima, naručivanja i zaprimanja artikala od dobavljača te izdavanja računa, provođenja inventure, upravljanja satnicom te izrade povratnice za dobavljača. Uz navedene mogućnosti, administrator će moći upravljati zaposlenicima, skladištem te stornirati račune, a bit će dodijeljen trgovini od strane superusera koji ima najveće ovlasti. Superuser moći će dodavati nove lokacije trgovina te kreirati administratorske profile za vlasnike trgovina. Uz sve navedeno, aplikacija će prikazivati i statistiku prodaje kako bi se lakše pratio razvoj poslovanja. Cilj ove aplikacije je, kao što je ranije navedeno, olakšavanje poslovanja maloprodajnih trgovina mješovite robe.
 ## 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Opis 
-| F01 | Registracija i prijava | Za pristup aplikaciji potrebne su registracija i prijava jednog od tri vrste korisnika – superusera, administratora ili zaposlenika. |
+| ------------- | ------------- | ------------- |
 ## 1.4. Nefunkcionalni zahtjevi
 ## 1.5. Ključni pokazatelji uspjeha
 
