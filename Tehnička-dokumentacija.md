@@ -106,10 +106,11 @@ Oznaka | Naziv | Opis
 ZA-1 | Odabir primke | Korisnik odabire primku koju je dobio od dobavljača prilikom dostave artikala u trgovinu
 ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl koji želi zaprimiti
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
-<br/>
 
 **Dio dijagrama klasa** <br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)
 **Dijagram aktivnosti** <br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)
 **Dijagram slijeda** <br/>
 
 ### 2.2.4 Naručivanje artikala
