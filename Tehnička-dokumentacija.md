@@ -134,6 +134,7 @@ NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodat
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20aktivnosti.jpg)
 
 **Dijagram slijeda**<br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.5 Izrada računa kupcu
 **Opis** <br/><br/>
@@ -153,6 +154,7 @@ IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20aktivnosti.jpg)
 
 **Dijagram slijeda**<br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.6 Inventura
 **Opis** <br/><br/>
@@ -190,7 +192,8 @@ SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bud
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20aktivnosti.jpg)  
-**Dijagram slijeda** <br/>
+**Dijagram slijeda** <br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.8 Upravljanje satnicom
 **Opis**
