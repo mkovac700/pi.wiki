@@ -35,7 +35,7 @@ U ovom poglavlju biti će prikazani dijagrami koji se odnose na cijelokupni diza
 Dijagram na slici ispod je ERA dijagram naše aplikacije.
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
 ### 2.1.2 Dijagram klasa 
-Dijagram na slici ispod je dijagram klasa naše aplikacije. 
+Dijagram na slici ispod je cjelokupni dijagram klasa naše aplikacije. 
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 [Veći prikaz dostupan klikom ovdje](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 ### 2.1.3 Dijagram slučajeva korištenja
