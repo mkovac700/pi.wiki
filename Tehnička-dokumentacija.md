@@ -69,49 +69,50 @@ Izrada povratnice:
 
 ## 2.2. Detaljni opis funkcionalnosti
 ### 2.2.1 Registracija i prijava
-Opis  
+**Opis**  
 
 Funkcionalnost omogućava prijavu korisnika u sustav, pri čemu se razlikuju tri vrste korisnika - superuser, administrator i zaposlenik. Superuser ima najveće ovlasti među kojima je najvažnije registriranje drugih korisnika te dodijeljivanje određenih administratorskih ovlasti vlasniku pojedine trgovine. Administrator od superusera dobiva poseban generirani kod za registraciju, a neke od ovlasti koje ima su mogućnost upravljanja zaposlenicima, skladištem te storniranje računa. Zaposlenik (običan korisnik) može obavljati samo osnovne funkcionalnosti poput izdavanja računa, upravljanja satnicom, zaprimanje artikala i slično. Kod prijave se provjerava ispravnost unesenih podataka te vrsta prijavljenog korisnika.
   
-Funkcijski zahtjevi
+**Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 |RP-1|Unos korisničkog imena i lozinke|Korisnik unosi korisničko ime i lozinku| 
 |RP-2|Prijava u sustav|Provjera ispravnosti unesenih podataka, pri čemu sustav automatski prepoznaje vrstu korisnika koji se prijavljuje|  
 |RP-3|Registracija u sustav|U slučaju da je riječ o prvoj prijavi administratora, dodatno se zahtjeva i unos posebnog koda kojeg administrator dobiva od superusera|
 
-Dio dijagrama klasa  
-Dijagram aktivnosti  
-Dijagram slijeda  
+**Dio dijagrama klasa** 
+**Dijagram aktivnosti**
+**Dijagram slijeda**  
 
 ### 2.2.2 Upravljanje artiklima
-Opis
-Funkcijski zahtjevi
+**Opis**
+**Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+
+**Dio dijagrama klasa**
+**Dijagram aktivnosti**
+**Dijagram slijeda**
 
 ### 2.2.3 Zaprimanje artikala
 **Opis**  <br/><br/>
 Prilikom dostave od dobavljača, korisnik preko primke zaprima artikle u trgovinu. Na ovaj se način omogućuje evidencija zaprimljene robe u skladište te se njome povećava količina novih ili postojećih proizvoda na skladištu za vrijednost nabavljenu od dobavljača. Ovu je funkcionalnost moguće obaviti preko BAR koda ili ručnim odabirom artikla.<br/><br/>
-**Funkcijski zahtjevi** <br/><br/>
+**Funkcijski zahtjevi** <br/>
 
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 ZA-1 | Odabir primke | Korisnik odabire primku koju je dobio od dobavljača prilikom dostave artikala u trgovinu
 ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl koji želi zaprimiti
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
-
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+<br/>
+**Dio dijagrama klasa** <br/>
+**Dijagram aktivnosti** <br/>
+**Dijagram slijeda** <br/>
 
 ### 2.2.4 Naručivanje artikala
 **Opis**  <br/><br/>
 Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu. <br/><br/>
-**Funkcijski zahtjevi** <br/><br/>
+**Funkcijski zahtjevi** <br/>
 
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
@@ -136,7 +137,7 @@ IRK-1| Skeniranje koda | Korisnik skenira kod s artikla kako bi se isti pojavio 
 IRK-2| Upisivanje količine | Korisnik upisuje količinu za svaki proizvod, ukoliko je količina veća od 1
 IRK-3| Storniranje računa | Korisnik klikom na gumb može poništiti čitav račun ukoliko kupac odustane od kupnje
 IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu   
-  
+<br/>
 
 **Dio dijagrama klasa** <br/>  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20klasa.png)  
@@ -144,13 +145,24 @@ IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
 **Dijagram slijeda**<br/>  
 
 ### 2.2.6 Inventura
-Opis
-Funkcijski zahtjevi
+**Opis** <br/><br/>
+Inventura predstavlja godišnji popis imovine gdje je potrebno prikazati istinito i stvarno stanje imovine trgovine. Ova funkcionalnost omogućuje usporedbu stanja na skladištu sa stvarnim stanjem u trgovini te računa nastali višak ili manjak, a moguće ju je provoditi skeniranjem BAR koda ili ručnim odabirom artikala. <br/><br/>
+**Funkcijski zahtjevi** <br/>
+
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+I-1 | Odabir datuma | Korisnik odabire datum na koji se inventura izvršava, dok se u pozadini računa knjigovodstveno stanje godinu dana unatrag od odabranog datuma
+I-2 | Unos artikala | Prilikom fizičkog pregleda stanja u trgovini, u obrazac se upisuje odabrani artikl skeniranjem BAR koda ili ručnim unosom šifre te unosom jedinične cijene i količine koja je prebrojena
+I-3 | Učitavanje knjigovodstvenog stanja | Klikom na gumb „Učitaj knjigovodstveno stanje“ ispisuje se ukupna knjigovodstvena količina i cijena artikala na skladištu
+I-4 | Dohvaćanje stvarnog stanja | Klikom na gumb „Dohvati stvarno stanje“ izračuna se ukupna količina i cijena prebrojanih artikala
+I-5 | Obračun inventure | Klikom na gumb „Obračunaj inventuru“ ispiše se razlika knjigovodstvenog i stvarnog stanja te se određuje je li nastao višak ili manjak
+I-6 | Pohrana inventure | Klikom na gumb „Pohrani“ inventura se pohranjuje u bazu
+I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF dokument s napravljenom inventurom
+<br/>
+**Dio dijagrama klasa** <br/>
+**Dijagram aktivnosti** <br/>
+**Dijagram slijeda** <br/>
+
 ### 2.2.7 Statistika prodaje
 **Opis** <br/><br/>
 Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodanim artiklima kako bi ustvrdili koji proizvodi se najviše ili najmanje prodaju te koliki prihod generiraju.  <br/><br/> 
@@ -164,22 +176,35 @@ SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bud
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
+
 ### 2.2.8 Upravljanje satnicom
-Opis
-Funkcijski zahtjevi
+**Opis**
+
+**Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+
+**Dio dijagrama klasa**
+**Dijagram aktivnosti**
+**Dijagram slijeda**
+
 ### 2.2.9 Izrada povratnice
-Opis
-Funkcijski zahtjevi
+**Opis** <br/><br/>
+Ukoliko se utvrdi da je artikl iz nekog od različitih razloga neispravan te da ga se ne može prodati, potrebno ga je vratiti dobavljaču. Pomoću ove funkcionalnosti generira se PDF dokument s popisom artikala koji su namijenjeni za povrat.<br/><br/>
+**Funkcijski zahtjevi**<br/>
+
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-Dio dijagrama klasa
-Dijagram aktivnosti
-Dijagram slijeda
+IP-1 | Odabir dobavljača | Odabirom dobavljača prikazuju se svi artikli koje mu je moguće vratiti
+IP-2 | Odabir stavke za povrat | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl te upisuje količinu koju želi vratiti
+IP-3 | Dodavanje u povratnicu | Klikom na gumb „Dodaj u povratnicu“ artikl se dodaje na popis stavki povratnice
+IP-4 | Uklanjanje iz povratnice | Klikom na gumb „Ukloni odabranu stavku“ iz popisa stavki povratnice briše se odabrani artikl
+IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generira se PDF dokument koji sadrži popis artikala za povrat
+<br/>
+**Dio dijagrama klasa** <br/>
+**Dijagram aktivnosti** <br/>
+**Dijagram slijeda** <br/>
+
 ## 2.3. Testni podaci
 Podaci:
 
