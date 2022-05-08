@@ -6,6 +6,7 @@ Naša je aplikacija namijenjena različitim kupcima, odnosno trgovinama mješovi
 ## 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+F01 | Registracija i prijava | Za pristup aplikaciji potrebne su registracija i prijava jednog od tri vrste korisnika – superusera, administratora ili zaposlenika.
 ## 1.4. Nefunkcionalni zahtjevi
 ## 1.5. Ključni pokazatelji uspjeha
 
