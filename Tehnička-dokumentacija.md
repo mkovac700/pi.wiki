@@ -70,6 +70,9 @@ Opis
 Funkcijski zahtjevi
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+|RP-1|Unos korisničkog imena i lozinke|Korisnik unosi korisničko ime i lozinku| 
+|RP-2|Prijava u sustav|Provjera ispravnosti unesenih podataka i vrste korisnika|  
+
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
