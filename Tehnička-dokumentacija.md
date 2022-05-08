@@ -37,6 +37,9 @@ U ovom poglavlju biti će prikazani dijagrami koji se odnose na cijelokupni diza
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 [Veći prikaz dostupan klikom ovdje](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 ### 2.1.3 Dijagram slučajeva korištenja
+Dijagam na slici ispod je dijagram slučajeva korištenja korisnika i admina naše aplikacije.  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Use%20case%20diagram.jpg)
+
 ### 2.1.4 Arhitektura aplikacije
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
 ### 2.1.5 Prikazi zaslona
