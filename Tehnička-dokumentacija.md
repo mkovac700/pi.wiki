@@ -93,9 +93,12 @@ Oznaka | Naziv | Opis
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 
-**Dio dijagrama klasa**
-**Dijagram aktivnosti**
-**Dijagram slijeda**
+**Dio dijagrama klasa**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20klasa.png)
+**Dijagram aktivnosti**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20aktivnosti.png)
+**Dijagram slijeda**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20slijeda.png)
 
 ### 2.2.3 Zaprimanje artikala
 **Opis**  <br/><br/>
