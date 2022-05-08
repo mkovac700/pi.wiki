@@ -78,11 +78,13 @@ Oznaka | Naziv | Opis
 | ------------- | ------------- | ------------- |
 |RP-1|Unos korisničkog imena i lozinke|Korisnik unosi korisničko ime i lozinku| 
 |RP-2|Prijava u sustav|Provjera ispravnosti unesenih podataka, pri čemu sustav automatski prepoznaje vrstu korisnika koji se prijavljuje|  
-|RP-3|Registracija u sustav|U slučaju da je riječ o prvoj prijavi administratora, dodatno se zahtjeva i unos posebnog koda kojeg administrator dobiva od superusera|
 
-**Dio dijagrama klasa** 
-**Dijagram aktivnosti**
+**Dio dijagrama klasa**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20klasa.png) 
+**Dijagram aktivnosti**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20aktivnosti.png)
 **Dijagram slijeda**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20slijeda.png)  
 
 ### 2.2.2 Upravljanje artiklima
 **Opis**
