@@ -202,7 +202,7 @@ IP-4 | Uklanjanje iz povratnice | Klikom na gumb „Ukloni odabranu stavku“ iz
 IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generira se PDF dokument koji sadrži popis artikala za povrat
 <br/>
 **Dio dijagrama klasa** <br/>
-**Dijagram aktivnosti** <br/>
+**Dijagram aktivnosti ** <br/>
 **Dijagram slijeda** <br/>
 
 ## 2.3. Testni podaci
