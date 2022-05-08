@@ -29,7 +29,8 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 
 
 # 2. Specifikacija dizajna proizvoda
-## 2.1. Dizajn sustava
+## 2.1. Dizajn sustava  
+U ovom poglavlju biti će prikazani dijagrami koji se odnose na cijelokupni dizajn aplikacije. Oni služe kako bi dobili širu sliku funkcionalnosti naše aplikacije te kako će te funkcionalnosti biti izvedene u implementaciji.
 ### 2.1.1 ERA dijagram
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
 ### 2.1.2 Dijagram klasa  
