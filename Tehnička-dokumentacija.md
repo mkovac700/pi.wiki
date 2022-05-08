@@ -105,6 +105,7 @@ ZA-1 | Odabir primke | Korisnik odabire primku koju je dobio od dobavljača pril
 ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl koji želi zaprimiti
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
 <br/>
+
 **Dio dijagrama klasa** <br/>
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
@@ -159,6 +160,7 @@ I-5 | Obračun inventure | Klikom na gumb „Obračunaj inventuru“ ispiše se 
 I-6 | Pohrana inventure | Klikom na gumb „Pohrani“ inventura se pohranjuje u bazu
 I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF dokument s napravljenom inventurom
 <br/>
+
 **Dio dijagrama klasa** <br/>
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
@@ -201,8 +203,9 @@ IP-3 | Dodavanje u povratnicu | Klikom na gumb „Dodaj u povratnicu“ artikl s
 IP-4 | Uklanjanje iz povratnice | Klikom na gumb „Ukloni odabranu stavku“ iz popisa stavki povratnice briše se odabrani artikl
 IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generira se PDF dokument koji sadrži popis artikala za povrat
 <br/>
+
 **Dio dijagrama klasa** <br/>
-**Dijagram aktivnosti ** <br/>
+**Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
 
 ## 2.3. Testni podaci
