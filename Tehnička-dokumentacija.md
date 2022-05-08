@@ -86,10 +86,13 @@ Oznaka | Naziv | Opis
 |RP-2|Prijava u sustav|Provjera ispravnosti unesenih podataka, pri čemu sustav automatski prepoznaje vrstu korisnika koji se prijavljuje|  
 
 **Dio dijagrama klasa**  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost prijave u sustav.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20klasa.png) 
 **Dijagram aktivnosti**  
+Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost prijave u sustav.    
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20aktivnosti.png)
 **Dijagram slijeda**  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost prijave u sustav.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20slijeda.png)  
 
 ### 2.2.2 Upravljanje artiklima
@@ -105,10 +108,13 @@ Oznaka | Naziv | Opis
 |UA-3|Brisanje odabranog artikla|Odabrani se artikl briše iz baze podataka|
 
 **Dio dijagrama klasa**  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20klasa.png)
 **Dijagram aktivnosti**  
+Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20aktivnosti.png)
 **Dijagram slijeda**  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost upravljanja artiklima.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20slijeda.png)
 
 ### 2.2.3 Zaprimanje artikala
@@ -241,10 +247,13 @@ Oznaka | Naziv | Opis
 |US-4|Ispis izvješća|Generira se izvješće u obliku PDF dokumenta koje je moguće ispisati|
 
 **Dio dijagrama klasa**  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost upravljanja satnicom.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa%20(Marijan).png)
 **Dijagram aktivnosti**  
+Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20aktivnosti.png)
 **Dijagram slijeda**  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20slijeda.png)
 
 ### 2.2.9 Izrada povratnice
