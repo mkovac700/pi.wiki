@@ -18,6 +18,14 @@ F09 | Izrada povratnice | Omogućena izrada povratnica odabirom dobavljača koje
 ## 1.4. Nefunkcionalni zahtjevi
 Nefunkcionalni zahtjevi naše aplikacije obuhvaćaju sigurnost i zaštitu od neovlaštenog pristupa pomoću korisničkog imena i lozinke. Dizajn aplikacije mora biti napravljen na način da bude što intuitivniji, jednostavniji te pristupačniji korisniku za korištenje te mora biti omogućena pomoć korisnicima pritiskom tipke F1 kada im se, u svakom trenutku, u dijaloškom okviru prikazuju dodatne upute o formi na kojoj se nalaze. Aplikacija treba zadovoljavati zahtjeve za performanse u slučaju većeg povećanja korisnika, te mora imati kratko vrijeme odziva uz veliku brzinu procesuiranja podataka prilikom obrade. Usluge koje aplikacija nudi moraju biti dostupne bez prekida, odnosno 24/7.
 ## 1.5. Ključni pokazatelji uspjeha
+Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a neki od njih bili bi:
+* Trošak – prilikom definiranja svakog projekta potrebno je odrediti i cifru vrijednosti samog projekta te sve troškove vezane uz njega, te ukoliko se ostane unutar budžeta, može se reći kako je projekt uspješan
+* Vrijeme – definiranjem projekta definira se i određeni vremenski rok u kojem bi projekt trebao biti dovršen, te je pokazatelj uspjeha ako se projekt ispuni na vrijeme
+* Vjerodostojnost – svaki definirani projekt mora imati svoj izvor te mora biti uvjerljiv i autentičan
+* Objektivnost – svaki se definirani projekt treba zasnivati na činjeničnim pokazateljima, što omogućuje objektivnost te se time izbjegava utjecaj osobnih mišljenja ili iskustava članova tima
+* Kompetentnost tima – kako bi se projekt uspješno dovršio i ostvarili svi njegovi, članovi tima moraju biti kompetentni u području na koje se projekt odnosi
+* Angažiranost tima – kako bi projekt bio što uspješniji, potrebno je da se svi članovi tima aktivno uključuju i angažiraju u samoj izradi
+* Dostupnost resursa – jedna od važnih pretpostavki uspješnog projekta jer utječe na kvalitetu izrade
 
 
 # 2. Specifikacija dizajna proizvoda
