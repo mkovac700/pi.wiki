@@ -31,7 +31,9 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 # 2. Specifikacija dizajna proizvoda
 ## 2.1. Dizajn sustava
 ### 2.1.1 ERA dijagram
-### 2.1.2 Dijagram klasa
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
+### 2.1.2 Dijagram klasa  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Glavni%20dijagram%20klasa.png)  
 ### 2.1.3 Dijagram slučajeva korištenja
 ### 2.1.4 Arhitektura aplikacije
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
@@ -110,7 +112,8 @@ NA-3 | Unos količine | Nakon odabira artikla (klikom), korisnik upisuje količi
 NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodati odabrani artikl u upisanoj količini na narudžbenicu  |
 <br/>
 
-**Dio dijagrama klasa**<br/>
+**Dio dijagrama klasa**<br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti**<br/>
 **Dijagram slijeda**<br/>
 ### 2.2.5 Izrada računa kupcu
@@ -124,7 +127,8 @@ IRK-3| Storniranje računa | Korisnik klikom na gumb može poništiti čitav ra�
 IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu   
   
 
-**Dio dijagrama klasa** <br/>
+**Dio dijagrama klasa** <br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda**<br/>
 ### 2.2.6 Inventura
@@ -144,7 +148,8 @@ Oznaka | Naziv | Opis
 SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
 SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno  <br/>
   
-**Dio dijagrama klasa** <br/>
+**Dio dijagrama klasa** <br/>  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
 ### 2.2.8 Upravljanje satnicom
