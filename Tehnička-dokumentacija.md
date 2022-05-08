@@ -107,15 +107,11 @@ ZA-1 | Odabir primke | Korisnik odabire primku koju je dobio od dobavljača pril
 ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl koji želi zaprimiti
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
 
-**Dio dijagrama klasa** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)
-
-**Dijagram aktivnosti** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)
-
-**Dijagram slijeda** <br/>
+**Dio dijagrama klasa** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)<br/>
+**Dijagram aktivnosti** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)<br/>
+**Dijagram slijeda** <br/><br/>
 
 ### 2.2.4 Naručivanje artikala
 **Opis**  <br/><br/>
@@ -171,15 +167,11 @@ I-5 | Obračun inventure | Klikom na gumb „Obračunaj inventuru“ ispiše se 
 I-6 | Pohrana inventure | Klikom na gumb „Pohrani“ inventura se pohranjuje u bazu
 I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF dokument s napravljenom inventurom
 
-**Dio dijagrama klasa** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)
-
-**Dijagram aktivnosti** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)
-
-**Dijagram slijeda** <br/>
+**Dio dijagrama klasa** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)<br/>
+**Dijagram aktivnosti** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)<br/>
+**Dijagram slijeda** <br/><br/>
 
 ### 2.2.7 Statistika prodaje
 **Opis** <br/><br/>
@@ -219,17 +211,12 @@ IP-2 | Odabir stavke za povrat | Korisnik skeniranjem BAR koda ili ručnim odabi
 IP-3 | Dodavanje u povratnicu | Klikom na gumb „Dodaj u povratnicu“ artikl se dodaje na popis stavki povratnice
 IP-4 | Uklanjanje iz povratnice | Klikom na gumb „Ukloni odabranu stavku“ iz popisa stavki povratnice briše se odabrani artikl
 IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generira se PDF dokument koji sadrži popis artikala za povrat
-<br/>
 
-**Dio dijagrama klasa** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)
-
-**Dijagram aktivnosti** <br/>
-
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)
-
-**Dijagram slijeda** <br/>
+**Dio dijagrama klasa** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)<br/>
+**Dijagram aktivnosti** <br/><br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)<br/>
+**Dijagram slijeda** <br/><br/>
 
 ## 2.3. Testni podaci
 Podaci:
