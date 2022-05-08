@@ -129,11 +129,14 @@ NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodat
 <br/>
 
 **Dio dijagrama klasa**<br/>  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost naručivanja artikala od dobavljača.
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20klasa.png)   
-**Dijagram aktivnosti**<br/>  
+**Dijagram aktivnosti**<br/>   
+Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.     
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20aktivnosti.jpg)
 
 **Dijagram slijeda**<br/>  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.5 Izrada računa kupcu
@@ -149,11 +152,14 @@ IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
 <br/>
 
 **Dio dijagrama klasa** <br/>  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na fukncionalnost izdavanja računa kupcu.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>  
+Na slici ispod možemo vidjeti dio dijagram aktivnosti koji se odnosi na fukncionalnost izdavanja računa kupcu.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20aktivnosti.jpg)
 
 **Dijagram slijeda**<br/>  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost izdavanja računa kupcu.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.6 Inventura
@@ -189,10 +195,13 @@ SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji,
 SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno  <br/>
   
 **Dio dijagrama klasa** <br/>  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na pregledavanja statistike prodaje trgovine.
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>  
+Na slici ispod možemo vidjeti dijagram aktivnosi koji se odnosi na pregledavanja statistike prodaje trgovine.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20aktivnosti.jpg)  
 **Dijagram slijeda** <br/>  
+Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na pregledavanja statistike prodaje trgovine.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.8 Upravljanje satnicom
