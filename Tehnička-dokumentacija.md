@@ -93,10 +93,16 @@ Oznaka | Naziv | Opis
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20slijeda.png)  
 
 ### 2.2.2 Upravljanje artiklima
-**Opis**
+**Opis**  
+
+Funkcionalnost je namijenjena obavljanju CRUD operacija nad artiklima, dakle kroz ovu će se funkcionalnost moći dodavati novi artikli, izmjenjivati podatke o postojećim artiklima te brisati postojeće artikle koje trgovina više ne namjerava prodavati. Funkcionalnost cijelo vrijeme prikazuje stanje na skladištu. Funkcionalnost koristi generator QR ili BAR koda koji sadrži osnovne podatke o artiklu (npr. ID i cijena) za očitavanje artikala.
+
 **Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+|UA-1|Dodavanje novog artikla|Otvara se nova forma u kojoj korisnik upisuje podatke o artiklu, nakon čega se novo kreirani artikl pohranjuje u bazu|
+|UA-2|Uređivanje odabranog artikla|Otvara se ista forma kao i za dodavanje novog artikla, a razlikuje se po tome što korisnik može mijenjati samo određene informacije o artiklu te se podaci ažuriraju u bazi|
+|UA-3|Brisanje odabranog artikla|Odabrani se artikl briše iz baze podataka|
 
 **Dio dijagrama klasa**  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20klasa.png)
@@ -222,11 +228,17 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na pregledavanja 
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20slijeda.jpg)  
 
 ### 2.2.8 Upravljanje satnicom
-**Opis**
+**Opis**  
+
+Funkcionalnost omogućava pregled zapisa o satnici po odabranom kriteriju, unos radnih sati, ažuriranje postojećih zapisa te brisanje zapisa. Osim toga, moguće je generirati i izvješće za ispis.
 
 **Funkcijski zahtjevi**
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+|US-1|Dodavanje novog zapisa|Otvara se nova forma za unos podataka o novom zapisu satnice, nakon čega se zapis sprema u bazu podataka|
+|US-2|Uređivanje odabranog zapisa|Otvara se ista forma kao i kod dodavanja novog zapisa, a razlikuje se po tome što zaposlenik može promijeniti samo određene podatke za taj zapis (npr. broj sati), nakon čega se zapis ažurira u bazi podataka|
+|US-3|Brisanje odabranog zapisa|Odabrani se zapis briše iz baze podataka|
+|US-4|Ispis izvješća|Generira se izvješće u obliku PDF dokumenta koje je moguće ispisati|
 
 **Dio dijagrama klasa**  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa%20(Marijan).png)
