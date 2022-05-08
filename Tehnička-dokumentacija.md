@@ -33,7 +33,7 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 ### 2.1.1 ERA dijagram
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
 ### 2.1.2 Dijagram klasa  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Glavni%20dijagram%20klasa.png)  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 ### 2.1.3 Dijagram slučajeva korištenja
 ### 2.1.4 Arhitektura aplikacije
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
@@ -113,9 +113,10 @@ NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodat
 <br/>
 
 **Dio dijagrama klasa**<br/>  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20klasa.png)  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20klasa.png)   
 **Dijagram aktivnosti**<br/>
-**Dijagram slijeda**<br/>
+**Dijagram slijeda**<br/>  
+
 ### 2.2.5 Izrada računa kupcu
 Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja.
 **Funkcijski zahtjevi** <br/>
@@ -130,7 +131,8 @@ IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
 **Dio dijagrama klasa** <br/>  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>
-**Dijagram slijeda**<br/>
+**Dijagram slijeda**<br/>  
+
 ### 2.2.6 Inventura
 Opis
 Funkcijski zahtjevi
@@ -149,7 +151,7 @@ SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji,
 SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno  <br/>
   
 **Dio dijagrama klasa** <br/>  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20klasa.png)  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa.png)  
 **Dijagram aktivnosti** <br/>
 **Dijagram slijeda** <br/>
 ### 2.2.8 Upravljanje satnicom
