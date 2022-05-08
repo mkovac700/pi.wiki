@@ -108,9 +108,11 @@ ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim o
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
 
 **Dio dijagrama klasa** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/><br/>
 
 ### 2.2.4 Naručivanje artikala
@@ -168,9 +170,11 @@ I-6 | Pohrana inventure | Klikom na gumb „Pohrani“ inventura se pohranjuje u
 I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF dokument s napravljenom inventurom
 
 **Dio dijagrama klasa** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/><br/>
 
 ### 2.2.7 Statistika prodaje
@@ -213,9 +217,11 @@ IP-4 | Uklanjanje iz povratnice | Klikom na gumb „Ukloni odabranu stavku“ iz
 IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generira se PDF dokument koji sadrži popis artikala za povrat
 
 **Dio dijagrama klasa** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/><br/>
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)<br/>
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/><br/>
 
 ## 2.3. Testni podaci
