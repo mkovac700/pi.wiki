@@ -66,7 +66,10 @@ Izrada povratnice:
 
 ## 2.2. Detaljni opis funkcionalnosti
 ### 2.2.1 Registracija i prijava
-Opis
+Opis  
+
+Funkcionalnost omogućava prijavu korisnika u sustav, pri čemu se razlikuju tri vrste korisnika - superuser, administrator i zaposlenik. Superuser ima najveće ovlasti među kojima je najvažnije registriranje drugih korisnika te dodijeljivanje određenih administratorskih ovlasti vlasniku pojedine trgovine. Administrator od superusera dobiva poseban generirani kod za registraciju, a neke od ovlasti koje ima su mogućnost upravljanja zaposlenicima, skladištem te storniranje računa. Zaposlenik (običan korisnik) može obavljati samo osnovne funkcionalnosti poput izdavanja računa, upravljanja satnicom, zaprimanje artikala i slično. Kod prijave se provjerava ispravnost unesenih podataka te vrsta prijavljenog korisnika.
+  
 Funkcijski zahtjevi
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
