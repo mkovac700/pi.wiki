@@ -34,6 +34,7 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
 ### 2.1.2 Dijagram klasa  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
+[Veći prikaz dostupan klikom ovdje](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
 ### 2.1.3 Dijagram slučajeva korištenja
 ### 2.1.4 Arhitektura aplikacije
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
