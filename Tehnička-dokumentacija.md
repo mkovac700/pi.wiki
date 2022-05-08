@@ -7,8 +7,18 @@ Naša je aplikacija namijenjena različitim kupcima, odnosno trgovinama mješovi
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 F01 | Registracija i prijava | Za pristup aplikaciji potrebne su registracija i prijava jednog od tri vrste korisnika – superusera, administratora ili zaposlenika.
+F02 | Upravljanje artiklima | Omogućeno dodavanje novih artikala te povećavanje i smanjivanje količine postojećih artikala.
+F03 | Zaprimanje artikala | Evidencija zaprimljene robe u skladište pomoću primke, moguće zaprimanje novih ili postojećih proizvoda na skladištu.
+F04 | Naručivanje artikala | Omogućena izrada narudžbenica pomoću odabira željenog dobavljača te šifre i željene količine artikala za narudžbu.
+F05 | Izrada računa kupcu | Kreiranje, izdavanje i moguće poništavanje računa za prodane artikle korištenjem BAR koda.
+F06 | Inventura | Omogućena usporedba stanja na skladištu sa stvarnim stanjem u trgovini računanjem inventurne razlike (viška ili manjka) prema knjigovodstvenom i stvarnom stanju.
+F07 | Statistika prodaje | Analitički prikaz prodaje po artiklu i kategoriji s obzirom na odabrano filtriranje po određenim kriterijima.
+F08 | Upravljanje satnicom | Omogućen unos radnih sati od strane zaposlenika.
+F09 | Izrada povratnice | Omogućena izrada povratnica odabirom dobavljača kojem artikle vraćamo te šifre i željene količine artikala za povrat.
 ## 1.4. Nefunkcionalni zahtjevi
+Nefunkcionalni zahtjevi naše aplikacije obuhvaćaju sigurnost i zaštitu od neovlaštenog pristupa pomoću korisničkog imena i lozinke. Dizajn aplikacije mora biti napravljen na način da bude što intuitivniji, jednostavniji te pristupačniji korisniku za korištenje te mora biti omogućena pomoć korisnicima pritiskom tipke F1 kada im se, u svakom trenutku, u dijaloškom okviru prikazuju dodatne upute o formi na kojoj se nalaze. Aplikacija treba zadovoljavati zahtjeve za performanse u slučaju većeg povećanja korisnika, te mora imati kratko vrijeme odziva uz veliku brzinu procesuiranja podataka prilikom obrade. Usluge koje aplikacija nudi moraju biti dostupne bez prekida, odnosno 24/7.
 ## 1.5. Ključni pokazatelji uspjeha
+
 
 # 2. Specifikacija dizajna proizvoda
 ## 2.1. Dizajn sustava
