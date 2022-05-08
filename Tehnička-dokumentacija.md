@@ -95,21 +95,23 @@ Dijagram slijeda
 
 ### 2.2.3 Zaprimanje artikala
 **Opis**  <br/><br/>
-
 Prilikom dostave od dobavljača, korisnik preko primke zaprima artikle u trgovinu. Na ovaj se način omogućuje evidencija zaprimljene robe u skladište te se njome povećava količina novih ili postojećih proizvoda na skladištu za vrijednost nabavljenu od dobavljača. Ovu je funkcionalnost moguće obaviti preko BAR koda ili ručnim odabirom artikla.<br/><br/>
-
 **Funkcijski zahtjevi** <br/><br/>
 
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
+ZA-1 | Odabir primke | Korisnik odabire primku koju je dobio od dobavljača prilikom dostave artikala u trgovinu
+ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim odabirom odabire artikl koji želi zaprimiti
+ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
+
 Dio dijagrama klasa
 Dijagram aktivnosti
 Dijagram slijeda
 
 ### 2.2.4 Naručivanje artikala
-**Opis**  <br/>
-Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu. <br/>
-**Funkcijski zahtjevi** <br/>
+**Opis**  <br/><br/>
+Korisnik izrađuje narudžbenicu odabirući artike za koje smatra da ih nema dovoljno na skladištu. <br/><br/>
+**Funkcijski zahtjevi** <br/><br/>
 
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
