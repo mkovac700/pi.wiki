@@ -228,9 +228,12 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na pregledavanja 
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 
-**Dio dijagrama klasa**
-**Dijagram aktivnosti**
-**Dijagram slijeda**
+**Dio dijagrama klasa**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa%20(Marijan).png)
+**Dijagram aktivnosti**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20aktivnosti.png)
+**Dijagram slijeda**  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20slijeda.png)
 
 ### 2.2.9 Izrada povratnice
 **Opis** <br/><br/>
