@@ -108,9 +108,13 @@ ZA-2 | Odabir stavke za zaprimanje | Korisnik skeniranjem BAR koda ili ručnim o
 ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprima se na stanje skladišta
 
 **Dio dijagrama klasa** <br/>
+
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/>
+
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/>
 
 ### 2.2.4 Naručivanje artikala
@@ -166,10 +170,15 @@ I-4 | Dohvaćanje stvarnog stanja | Klikom na gumb „Dohvati stvarno stanje“ 
 I-5 | Obračun inventure | Klikom na gumb „Obračunaj inventuru“ ispiše se razlika knjigovodstvenog i stvarnog stanja te se određuje je li nastao višak ili manjak
 I-6 | Pohrana inventure | Klikom na gumb „Pohrani“ inventura se pohranjuje u bazu
 I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF dokument s napravljenom inventurom
-<br/>
 
 **Dio dijagrama klasa** <br/>
+
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/>
+
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/>
 
 ### 2.2.7 Statistika prodaje
@@ -213,7 +222,13 @@ IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generi
 <br/>
 
 **Dio dijagrama klasa** <br/>
+
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti** <br/>
+
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda** <br/>
 
 ## 2.3. Testni podaci
