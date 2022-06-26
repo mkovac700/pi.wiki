@@ -43,7 +43,7 @@ Dijagram na slici ispod je dijagram slučajeva korištenja korisnika i admina na
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Use%20case%20diagram.jpg)
 
 ### 2.1.4 Arhitektura aplikacije
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/arhitektura.png)  
+![Arhitektura aplikacije](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/Arhitektura%20aplikacije.jpeg?token=GHSAT0AAAAAABVZ6XJ5ZNDZEVGHZ4P7EIWEYVY5HGA) 
 ### 2.1.5 Prikazi zaslona
 Prijava korisnika u aplikaciju:  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/prijava_screen.png)   
@@ -155,7 +155,7 @@ NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodat
 
 **Dio dijagrama klasa**<br/>  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost naručivanja artikala od dobavljača.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20klasa.png)   
+![Dijagram klasa - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DK%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ5WTAFUCHHTASOL2E6YVY5JUQ)  
 **Dijagram aktivnosti**<br/>   
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.     
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20aktivnosti.jpg)
