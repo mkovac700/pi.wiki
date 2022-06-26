@@ -133,7 +133,7 @@ Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionaln
 ![Dijagram klasa - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DK%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ5WTAFUCHHTASOL2E6YVY5JUQ)  
 **Dijagram aktivnosti**<br/>   
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.     
-![Dijagram slijeda - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DS%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ4HAN2DIPPX2I35SKMYVY5NVA)
+![Dijagram aktivnosti - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DA%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ5E2KBZIFM3CTA76ICYVY57VQ)
 
 **Dijagram slijeda**<br/>  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.  
