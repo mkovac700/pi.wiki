@@ -44,30 +44,6 @@ Dijagram na slici ispod je dijagram slučajeva korištenja korisnika i admina na
 
 ### 2.1.4 Arhitektura aplikacije
 ![Arhitektura aplikacije](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/Arhitektura%20aplikacije.jpeg?token=GHSAT0AAAAAABVZ6XJ5ZNDZEVGHZ4P7EIWEYVY5HGA) 
-### 2.1.5 Prikazi zaslona
-Prijava korisnika u aplikaciju:  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/prijava_screen.png)   
-Početni zaslon nakon prijave:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/home_screen.png)  
-Upravljanje artiklima na skladištu: 
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/upravljanje_artiklima_screen.png)  
-Dodavanje novog artikla na skladište:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/dodaj%20novi%20artikl_screen.png)  
-Zaprimanje artikla:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/zaprimanje%20artikala_screen.png)  
-Naručivanje artikla od dobavljača:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/narucivanje_artikala_screen.png)  
-
-Inventura:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/inventura_screen.png)  
-
-Upravljanje satnicom zaposlenika:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/upravljanje%20satnicom_screen.png)  
-Izrada povratnice:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/izrada%20povratnice_screen.png)  
-
-
-
 
 
 
