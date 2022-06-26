@@ -33,7 +33,7 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 U ovom poglavlju biti će prikazani dijagrami koji se odnose na cijelokupni dizajn aplikacije. Oni služe kako bi dobili širu sliku funkcionalnosti naše aplikacije te kako će te funkcionalnosti biti izvedene u implementaciji.
 ### 2.1.1 ERA dijagram
 Dijagram na slici ispod je ERA dijagram naše aplikacije.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/era%20model.jpeg)  
+![Glavni ERA model](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/Glavni%20ERA%20Model.jpeg?token=GHSAT0AAAAAABVZ6XJ4UVIKR3NCWQUFON72YVY5LJA)
 ### 2.1.2 Dijagram klasa 
 Dijagram na slici ispod je cjelokupni dijagram klasa naše aplikacije. 
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
@@ -57,12 +57,10 @@ Zaprimanje artikla:
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/zaprimanje%20artikala_screen.png)  
 Naručivanje artikla od dobavljača:
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/narucivanje_artikala_screen.png)  
-Izgled zaslona gdje se kreira račun: 
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/racun_screen.png)  
+
 Inventura:
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/inventura_screen.png)  
-Statistika prodaje:
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/statistika%20prodaje_screen.png)  
+
 Upravljanje satnicom zaposlenika:
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/upravljanje%20satnicom_screen.png)  
 Izrada povratnice:
@@ -158,7 +156,7 @@ Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionaln
 ![Dijagram klasa - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DK%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ5WTAFUCHHTASOL2E6YVY5JUQ)  
 **Dijagram aktivnosti**<br/>   
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.     
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20aktivnosti.jpg)
+![Dijagram slijeda - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DS%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ4HAN2DIPPX2I35SKMYVY5NVA)
 
 **Dijagram slijeda**<br/>  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.  
@@ -178,14 +176,14 @@ IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu
 
 **Dio dijagrama klasa** <br/>  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na fukncionalnost izdavanja računa kupcu.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20klasa.png)  
+![Dijagram klasa - Izrada računa kupcu](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DK%20%20Izrada%20ra%C4%8Duna%20kupcu.png?token=GHSAT0AAAAAABVZ6XJ5RQRH35HGIDW4DURUYVY5OGQ)
 **Dijagram aktivnosti** <br/>  
 Na slici ispod možemo vidjeti dio dijagram aktivnosti koji se odnosi na fukncionalnost izdavanja računa kupcu.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20aktivnosti.jpg)
+![Dijagram aktivnosti - Izrada računa kupcu](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DA%20-%20Izrada%20ra%C4%8Duna%20kupcu.png?token=GHSAT0AAAAAABVZ6XJ4GXUMC7GCUJ6327IQYVY5O3Q)
 
 **Dijagram slijeda**<br/>  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost izdavanja računa kupcu.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F05%20-%20dijagram%20slijeda.jpg)  
+![Dijagram slijeda - Izrada računa kupcu](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DS%20-%20Izrada%20ra%C4%8Duna%20kupcu.png?token=GHSAT0AAAAAABVZ6XJ4RF7ZHEULAPLL6PRUYVY5PJA)
 
 ### 2.2.6 Inventura
 **Opis** <br/><br/>
@@ -221,17 +219,17 @@ Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodan
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
 SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
-SP-2| Odabir vrste sortiranja | Korisnik odabire želi li da prikaz podataka bude sortiran uzlazno ili silazno  <br/>
+SP-2| Odabir vrste izvještaja | Korisnik odabire želi li imati prikaz po artiklu ili katergoriji ili pak ukupni rezultat poslovanja  <br/>
   
 **Dio dijagrama klasa** <br/>  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na pregledavanja statistike prodaje trgovine.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa.png)  
+![Dijagram klasa - Statistika prodaje](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DK%20-%20Statistika%20prodaje.png?token=GHSAT0AAAAAABVZ6XJ4B6DG7FGDTKMU2AKYYVY5Q5Q)
 **Dijagram aktivnosti** <br/>  
 Na slici ispod možemo vidjeti dijagram aktivnosi koji se odnosi na pregledavanja statistike prodaje trgovine.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20aktivnosti.jpg)  
+![Dijagram aktivnosti - Statistika prodaje](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DA%20-%20Statistika%20prodaje.png?token=GHSAT0AAAAAABVZ6XJ5PMMLBJS2QSULHDM6YVY5ROA)
 **Dijagram slijeda** <br/>  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na pregledavanja statistike prodaje trgovine.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F07%20-%20dijagram%20slijeda.jpg)  
+![Dijagram slijeda - Statistika prodaje](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DS%20-%20Statistika%20prodaje.png?token=GHSAT0AAAAAABVZ6XJ5AXZSY3QI55KURQPOYVY5R4Q)
 
 ### 2.2.8 Upravljanje satnicom
 **Opis**  
@@ -282,7 +280,7 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20slijeda.png)
 
 ## 2.3. Testni podaci
-Podaci:
+Podaci:bbasic, 12345 (superAdmin)
 
 ## 2.4. Podešavanje razvojne okoline
 Potrebno:
