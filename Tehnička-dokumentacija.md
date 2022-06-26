@@ -149,6 +149,7 @@ NA-1 | Odabir dobavljača | Korisnik odabire iz sustava ponuđene dobavljače |
 NA-2 | Unos šifre artikla | Korisnik pretražuje po šifri artikla kako bi brže pronašao artikl koji traži od točno tog dobavljača|
 NA-3 | Unos količine | Nakon odabira artikla (klikom), korisnik upisuje količinu koja je potrebna trgovini|
 NA-4 | Dodaj u narudžbenicu | Korisnik klikom na gumb potvrđuje da želi dodati odabrani artikl u upisanoj količini na narudžbenicu  |
+NA-5 | Ukloni odabranu stavku | Korisnik klikom na gumb može ukoniti stavku za koju smatra da ipak nije potrebna  |
 <br/>
 
 **Dio dijagrama klasa**<br/>  
@@ -160,18 +161,19 @@ Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na fukncionaln
 
 **Dijagram slijeda**<br/>  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na fukncionalnost naručivanja artikala od dobavljača.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F04%20-%20dijagram%20slijeda.jpg)  
+![Dijagram slijeda - Naručivanje artikala](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/DS%20-%20Naru%C4%8Divanje%20artikala.png?token=GHSAT0AAAAAABVZ6XJ4R2IB6TTKWZVASLEOYVY5XEQ)
 
 ### 2.2.5 Izrada računa kupcu
 **Opis** <br/><br/>
-Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja. <br/><br/>
+Korisnik izrađuje račun kupcu čime se kreira novi račun s navedenim artiklima i njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, stanje na skladištu se isto tako mijenja. Dana je mogućnost storniranja računa, čime se iznos oduzima od trenutnog prometa poslovnice te artikli vraćaju na skaldište. <br/><br/>
 **Funkcijski zahtjevi** <br/><br/>
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-IRK-1| Skeniranje koda | Korisnik skenira kod s artikla kako bi se isti pojavio na računu
+IRK-1| Skeniranje koda ili unos šifre | Korisnik skenira kod s artikla ili utipka šifru artikla kako bi se isti pojavio na računu
 IRK-2| Upisivanje količine | Korisnik upisuje količinu za svaki proizvod, ukoliko je količina veća od 1
 IRK-3| Storniranje računa | Korisnik klikom na gumb može poništiti čitav račun ukoliko kupac odustane od kupnje
-IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu   
+IRK-4| Izdavanje računa | Korisnik klikom na gumb izdaje račun kupcu   |
+IRK-5| Uklanjanje stavke | Korisnik može ukloniti stavku s računa prije izdavanja ukoliko se kupac predomislio  |
 <br/>
 
 **Dio dijagrama klasa** <br/>  
@@ -218,8 +220,8 @@ Uz pomoć ove funkcionalnosti korisnici aplikacije mogu vidjeti detalje o prodan
 **Funkcijski zahtjevi** <br/><br/>
 Oznaka | Naziv | Opis 
 | ------------- | ------------- | ------------- |
-SP-1| Odabir kriterija za sortiranje| Korisnik odabire kriterij (najprodavaniji, najmanje prodavan i sl)
-SP-2| Odabir vrste izvještaja | Korisnik odabire želi li imati prikaz po artiklu ili katergoriji ili pak ukupni rezultat poslovanja  <br/>
+SP-1| Odabir kriterija za sortiranje| Korisnik odabire koji analitički pogled želi imati (po artiklu ili kategoriji)
+SP-2| Odabir izvještaja ukupnog poslovanja| Korisnik odabire pregled ukupnog poslovanja koji sadrže sve proizvode i kategorije njegove poslovnice <br/>
   
 **Dio dijagrama klasa** <br/>  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na pregledavanja statistike prodaje trgovine.
