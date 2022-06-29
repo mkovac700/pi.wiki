@@ -33,7 +33,7 @@ Uspješnost projekta moguće je mjeriti različitim pokazateljima uspjeha, a nek
 U ovom poglavlju biti će prikazani dijagrami koji se odnose na cijelokupni dizajn aplikacije. Oni služe kako bi dobili širu sliku funkcionalnosti naše aplikacije te kako će te funkcionalnosti biti izvedene u implementaciji.
 ### 2.1.1 ERA dijagram
 Dijagram na slici ispod je ERA dijagram naše aplikacije.
-![Glavni ERA model](https://raw.githubusercontent.com/foivz/pi22-bbasic-mkovac-tkovacevi/master/Documentation/Glavni%20ERA%20Model.jpeg?token=GHSAT0AAAAAABVZ6XJ4UVIKR3NCWQUFON72YVY5LJA)
+![Glavni ERA model](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Glavni%20ERA%20Model.jpeg)
 ### 2.1.2 Dijagram klasa 
 Dijagram na slici ispod je cjelokupni dijagram klasa naše aplikacije. 
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/glavni%20dijagram%20klasa.jpeg)
