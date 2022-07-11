@@ -185,7 +185,7 @@ Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionaln
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost provođenja inventure.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Inventura.png?raw=true)
+<img src="https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Inventura.png?raw=true" width="400">
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost provođenja inventure.
@@ -252,7 +252,7 @@ Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionaln
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost izrade povratnice.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Izrada%20povratnice.png?raw=true)
+<img src="https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Izrada%20povratnice.png?raw=true" width="400">
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost izrade povratnice.
