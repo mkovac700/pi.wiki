@@ -260,6 +260,12 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost
 
 ## 2.3. Testni podaci
 bbasic, 12345 (superAdmin)
+mkovac, 12345 (superAdmin)
+tkovacevi, 12345 (superAdmin)
+ipavic, ipavic123 (voditelj)
+mlovren, mlovren123 (voditelj)
+dperkovic, dperkovic123 (blagajnik)
+lkranjcar, lkranjcar123 (blagajnik)
 
 
 ## 2.4. Podešavanje razvojne okoline
