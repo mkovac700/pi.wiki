@@ -37,7 +37,7 @@ Dijagram na slici ispod je ERA dijagram naše aplikacije.
 ### 2.1.2 Dijagram slučajeva korištenja
 Dijagram na slici ispod je dijagram slučajeva korištenja korisnika i admina naše aplikacije.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/Use%20case%20diagram.jpg)
-### 2.1.4 Arhitektura aplikacije
+### 2.1.3 Arhitektura aplikacije
 ![Arhitektura aplikacije](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/Arhitektura%20aplikacije.jpeg?raw=true) 
 
 
@@ -55,14 +55,16 @@ Oznaka | Naziv | Opis
 |RP-2|Prijava u sustav|Provjera ispravnosti unesenih podataka, pri čemu sustav automatski prepoznaje vrstu korisnika koji se prijavljuje|  
 
 **Dio dijagrama klasa**  
-Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost prijave u sustav.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20klasa.png) 
-**Dijagram aktivnosti**  
-Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost prijave u sustav.    
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20aktivnosti.png)
-**Dijagram slijeda**  
-Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost prijave u sustav.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F01%20-%20dijagram%20slijeda.png)  
+Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost registracije i prijave u sustav.  
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20%20Registracija%20i%20prijava.jpg?raw=true) 
+**Dijagrami aktivnosti**  
+Na slikama ispod možemo vidjeti dijagrame aktivnosti koji se odnose na funkcionalnost registracije i prijave u sustav.    
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Registracija.jpg?raw=true)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Prijava.jpg?raw=true)
+**Dijagrami slijeda**  
+Na slikama ispod možemo vidjeti dijagrame slijeda koji se odnose na funkcionalnost registracije i prijave u sustav.   
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Registracija.jpg?raw=true)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Prijava.jpg?raw=true)   
 
 ### 2.2.2 Upravljanje artiklima
 **Opis**  
