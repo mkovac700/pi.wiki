@@ -56,11 +56,13 @@ Oznaka | Naziv | Opis
 
 **Dio dijagrama klasa**  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost registracije i prijave u sustav.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20%20Registracija%20i%20prijava.jpg?raw=true) 
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20%20Registracija%20i%20prijava.jpg?raw=true)
+ 
 **Dijagrami aktivnosti**  
 Na slikama ispod možemo vidjeti dijagrame aktivnosti koji se odnose na funkcionalnost registracije i prijave u sustav.    
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Registracija.jpg?raw=true)
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Prijava.jpg?raw=true)
+
 **Dijagrami slijeda**  
 Na slikama ispod možemo vidjeti dijagrame slijeda koji se odnose na funkcionalnost registracije i prijave u sustav.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Registracija.jpg?raw=true)
@@ -81,9 +83,11 @@ Oznaka | Naziv | Opis
 **Dio dijagrama klasa**  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20klasa.png)
+
 **Dijagram aktivnosti**  
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost upravljanja artiklima.   
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20aktivnosti.png)
+
 **Dijagram slijeda**  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost upravljanja artiklima.  
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20slijeda.png)
