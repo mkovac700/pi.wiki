@@ -259,7 +259,8 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Izrada%20povratnice.png?raw=true)
 
 ## 2.3. Testni podaci
-Podaci:bbasic, 12345 (superAdmin)
+bbasic, 12345 (superAdmin)
+
 
 ## 2.4. Podešavanje razvojne okoline
 Potrebno:
