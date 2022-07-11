@@ -82,15 +82,15 @@ Oznaka | Naziv | Opis
 
 **Dio dijagrama klasa**  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost upravljanja artiklima.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20klasa.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20Upravljanje%20artiklima.jpg?raw=true)
 
 **Dijagram aktivnosti**  
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost upravljanja artiklima.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20aktivnosti.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Upravljanje%20artiklima.jpg?raw=true)
 
 **Dijagram slijeda**  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost upravljanja artiklima.  
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F02%20-%20dijagram%20slijeda.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Upravljanje%20artiklima.jpg?raw=true)
 
 ### 2.2.3 Zaprimanje artikala
 **Opis**  <br/><br/>
@@ -105,15 +105,15 @@ ZA-3 | Zaprimanje artikala | Klikom na gumb „Zaprimi“ odabrana stavka zaprim
 
 **Dio dijagrama klasa** <br/><br/>
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost zaprimanja artikala na skladište.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20klasa.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20Zaprimanje%20artikala.png?raw=true)
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost zaprimanja artikala na skladište.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20aktivnosti.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Zaprimanje%20artikala.png?raw=true)
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost zaprimanja artikala na skladište.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F03%20-%20dijagram%20slijeda.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Zaprimanje%20artikala.png?raw=true)
 
 ### 2.2.4 Naručivanje artikala
 **Opis**  <br/><br/>
@@ -181,15 +181,15 @@ I-7 | Ispis izvješća | Klikom na gumb „Ispis izvješća“ generira se PDF d
 
 **Dio dijagrama klasa** <br/><br/>
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost provođenja inventure.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20klasa.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20Inventura.png?raw=true)
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost provođenja inventure.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20aktivnosti.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Inventura.png?raw=true)
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost provođenja inventure.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F06%20-%20dijagram%20slijeda.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Inventura.png?raw=true)
 
 ### 2.2.7 Statistika prodaje
 **Opis** <br/><br/>
@@ -225,13 +225,13 @@ Oznaka | Naziv | Opis
 
 **Dio dijagrama klasa**  
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost upravljanja satnicom.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20klasa%20(Marijan).png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20Upravljanje%20satnicom.jpg?raw=true)
 **Dijagram aktivnosti**  
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost upravljanja artiklima.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20aktivnosti.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Upravljanje%20satnicom.jpg?raw=true)
 **Dijagram slijeda**  
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost upravljanja artiklima.   
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F08%20-%20dijagram%20slijeda.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Upravljanje%20satnicom.jpg?raw=true)
 
 ### 2.2.9 Izrada povratnice
 **Opis** <br/><br/>
@@ -248,15 +248,15 @@ IP-5 | Generiranje povratnice | Klikom na gumb „Generiraj povratnicu“ generi
 
 **Dio dijagrama klasa** <br/><br/>
 Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionalnost izrade povratnice.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20klasa.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DK%20-%20Izrada%20povratnice.png?raw=true)
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost izrade povratnice.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20aktivnosti.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Izrada%20povratnice.png?raw=true)
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost izrade povratnice.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/master/Documentation/F09%20-%20dijagram%20slijeda.png)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Izrada%20povratnice.png?raw=true)
 
 ## 2.3. Testni podaci
 Podaci:bbasic, 12345 (superAdmin)
