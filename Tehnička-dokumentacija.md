@@ -109,7 +109,7 @@ Na slici ispod možemo vidjeti dio dijagrama klasa koji se odnosi na funkcionaln
 
 **Dijagram aktivnosti** <br/><br/>
 Na slici ispod možemo vidjeti dijagram aktivnosti koji se odnosi na funkcionalnost zaprimanja artikala na skladište.
-![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Zaprimanje%20artikala.png?raw=true|width=300px)
+![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DA%20-%20Zaprimanje%20artikala.png?raw=true|width=150px)
 
 **Dijagram slijeda** <br/><br/>
 Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost zaprimanja artikala na skladište.
