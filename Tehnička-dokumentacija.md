@@ -259,13 +259,13 @@ Na slici ispod možemo vidjeti dijagram slijeda koji se odnosi na funkcionalnost
 ![](https://github.com/foivz/pi22-bbasic-mkovac-tkovacevi/blob/dev/Documentation/DS%20-%20Izrada%20povratnice.png?raw=true)
 
 ## 2.3. Testni podaci
-**bbasic, 12345 (superAdmin)
-**mkovac, 12345 (superAdmin)
-**tkovacevi, 12345 (superAdmin)
-**ipavic, ipavic123 (voditelj)
-**mlovren, mlovren123 (voditelj)
-**dperkovic, dperkovic123 (blagajnik)
-**lkranjcar, lkranjcar123 (blagajnik)
+* bbasic, 12345 (superAdmin)
+* mkovac, 12345 (superAdmin)
+* tkovacevi, 12345 (superAdmin)
+* ipavic, ipavic123 (voditelj)
+* mlovren, mlovren123 (voditelj)
+* dperkovic, dperkovic123 (blagajnik)
+* lkranjcar, lkranjcar123 (blagajnik)
 
 
 ## 2.4. Podešavanje razvojne okoline
